@@ -1,0 +1,395 @@
+body {
+    background-color: #f5f2ea;
+    color: #242424;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.navbar-brand {
+    color: #ffffff;
+}
+.navbar {
+    padding: 16px 0;
+    background-color: #303030 !important;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    margin-left: 12px;
+    transition: color 0.2s;
+}
+
+.navbar .nav-link:hover {
+    color: #d8ffcf !important;
+}
+.navbar .nav-link.active {
+    color: #020f87;
+    font-weight: bold;
+    border-bottom: 2px solid #020f87;
+}
+
+.bg-light {
+    background-color: #e8e4dc !important;
+}
+
+.hero {
+    background-color: #e8e4dc;
+    padding: 70px 0;
+}
+
+.hero-box {
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 50px;
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.btn-success {
+    background-color: #527653;
+    border-color: #527653;
+}
+
+.btn-success:hover {
+    background-color: #3d5e3e;
+    border-color: #3d5e3e;
+}
+
+.btn-outline-success {
+    color: #527653;
+    border-color: #527653;
+}
+
+.btn-outline-success:hover {
+    background-color: #527653;
+    border-color: #527653;
+    color: #ffffff;
+}
+
+.btn {
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+#onas {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#onas p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444444;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    line-height: 1.6;
+}
+
+.section-bg {
+    background-color: #e8e4dc;
+}
+
+#mladata .card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #ffffff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#mladata .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+#mladata .card-img-top {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+#mladata .card-body {
+    padding: 22px;
+}
+
+#mladata .card-title {
+    font-size: 21px;
+}
+
+#mladata .card-text {
+    line-height: 1.6;
+    color: #555555;
+}
+
+.badge {
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 20px;
+}
+
+#mladata .badge.bg-success {
+    background-color: #d8ffcf !important;
+    color: #205c27;
+}
+
+#mladata .badge.bg-warning {
+    background-color: #fff0b8 !important;
+    color: #795500 !important;
+}
+
+.status-free {
+    background-color: #d8ffcf;
+    color: #205c27;
+}
+
+.status-reserved {
+    background-color: #fff0b8;
+    color: #795500;
+}
+
+.status-home {
+    background-color: #e3e3e3;
+    color: #444444;
+}
+
+#mladata + section {
+    background-color: #f5f2ea;
+}
+
+#mladata + section .border {
+    background-color: #ffffff;
+    border-color: #dedbd2 !important;
+    border-radius: 18px;
+    padding: 28px !important;
+    transition: transform 0.2s;
+}
+
+#mladata + section .border:hover {
+    transform: translateY(-4px);
+}
+
+#mladata + section h3 {
+    font-size: 32px;
+    color: #527653;
+}
+
+#mladata + section p {
+    line-height: 1.7;
+    color: #555555;
+}
+
+#reference {
+    background-color: #e8e4dc;
+}
+
+#reference .card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+#reference .card img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    object-fit: cover;
+}
+
+#reference .card-body {
+    padding: 22px;
+}
+
+#reference .card-text {
+    line-height: 1.7;
+    font-style: italic;
+    color: #444444;
+}
+
+#reference h6 {
+    color: #527653;
+}
+
+#kontakt {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#kontakt h2 {
+    font-size: 36px;
+}
+
+#kontakt p {
+    line-height: 1.7;
+}
+
+#kontakt a:not(.btn) {
+    color: #527653;
+    text-decoration: none;
+}
+
+#kontakt a:not(.btn):hover {
+    text-decoration: underline;
+}
+
+#kontakt .form-label {
+    font-weight: 600;
+}
+
+#kontakt .form-control {
+    border: 1px solid #d5d1c8;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+#kontakt .form-control:focus {
+    border-color: #527653;
+    box-shadow: 0 0 0 0.2rem rgba(82, 118, 83, 0.2);
+}
+
+#kontakt textarea {
+    resize: vertical;
+}
+
+footer {
+    background-color: #303030 !important;
+    color: #ffffff;
+    padding: 25px 0 !important;
+}
+
+footer p {
+    line-height: 1.6;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: transform 0.2s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.02);
+}
+
+.mobile-bar {
+    display: none;
+}
+
+@media (max-width: 767px) {
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .hero img {
+        max-height: 300px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    #onas p {
+        font-size: 16px;
+    }
+
+    #mladata .card-img-top {
+        height: 230px;
+    }
+
+    #reference .card img {
+        min-height: 150px;
+    }
+
+    #kontakt h2 {
+        font-size: 28px;
+    }
+
+    .gallery-img {
+        height: 150px;
+    }
+
+    .mobile-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 10px;
+        gap: 10px;
+        background-color: #ffffff;
+        box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.12);
+        z-index: 1000;
+    }
+
+    .mobile-bar .btn {
+        flex: 1;
+        padding: 12px;
+        font-weight: bold;
+    }
+
+    body {
+        padding-bottom: 75px;
+    }
+
+}
